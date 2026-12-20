@@ -18,8 +18,11 @@ public class Redirect {
     @Setter(AccessLevel.NONE)
     private String id;
 
-    @Column(name = "title", nullable = false)
+    @Column(name = "long_url", nullable = false)
     private String longUrl;
+
+    @Column(name="title", nullable = false)
+    private String title;
 
     @CreationTimestamp
     @Column(name = "created_at", nullable = false, updatable = false)
