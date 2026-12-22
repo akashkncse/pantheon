@@ -17,7 +17,6 @@ import java.time.Instant;
 @Table(name = "organization_members")
 @IdClass(OrganizationMemberId.class)
 @NoArgsConstructor
-@AllArgsConstructor
 @Getter
 @Setter
 public class OrganizationMember {
@@ -41,4 +40,12 @@ public class OrganizationMember {
     @CreationTimestamp
     @Column(name = "joined_at", nullable = false, updatable = false)
     private Instant joinedAt;
+
+    public OrganizationMember(User user,
+                              Organization organization,
+                              OrganizationRole organizationRole) {
+        this.user = user;
+        this.organization = organization;
+        this.role = organizationRole;
+    }
 }

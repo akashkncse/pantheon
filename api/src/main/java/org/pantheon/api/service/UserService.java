@@ -2,8 +2,8 @@ package org.pantheon.api.service;
 
 import lombok.RequiredArgsConstructor;
 import org.pantheon.api.dto.auth.*;
-import org.pantheon.api.exception.EmailAlreadyExists;
-import org.pantheon.api.exception.UsernameAlreadyExists;
+import org.pantheon.api.exception.auth.EmailAlreadyExists;
+import org.pantheon.api.exception.auth.UsernameAlreadyExists;
 import org.pantheon.api.model.User;
 import org.pantheon.api.repository.UserRepository;
 import org.springframework.security.crypto.password.PasswordEncoder;
